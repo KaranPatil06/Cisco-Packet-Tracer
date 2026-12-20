@@ -4,7 +4,7 @@ Reports generated from nine `.pkt` files (Packet Tracer 9.0.1.0858 and 8.2.2.040
 
 | # | Practical | Topic | Report | Source file |
 |---|---|---|---|---|
-| 01 | Static Routing (file actually uses OSPF) | 6 routers, 4 LANs, OSPF area 0 | [REPORT](practical-01-static-routing/REPORT.md) | `1_Static_Routing.pkt` |
+| 01 | Static Routing | 6 routers, 4 LANs, OSPF area 0 | [REPORT](practical-01-static-routing/REPORT.md) | `1_Static_Routing.pkt` |
 | 02 | Default Routing | 2 routers, default routes | [REPORT](practical-02-default-routing/REPORT.md) | `2_Default_Routing.pkt` |
 | 03 | Inter-VLAN Routing | Router-on-a-stick, 3 VLANs | [REPORT](practical-03-inter-vlan-routing/REPORT.md) | `3_Inter_VLAN.pkt` |
 | 04 | Static and Default Routing | Hub-and-spoke over serial links | [REPORT](practical-04-static-and-default-routing/REPORT.md) | `4_Static_Default_Routing.pkt` |
